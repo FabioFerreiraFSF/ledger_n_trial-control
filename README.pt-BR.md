@@ -6,7 +6,7 @@
 
 **Revise o fechamento do mês em minutos, e não linha por linha.** Esta ferramenta em Python lê os PDFs de balancete e razão que a contabilidade envia todo mês. Ela monta planilhas Excel que mostram o que mudou, como cada conta variou e quais lançamentos parecem estar na conta errada.
 
-![Controle mensal, janeiro a junho, gerado com os dados fictícios](docs/monthly_control.png)
+![Controle mensal, janeiro a Dezembro, gerado com os dados fictícios](docs/monthly_control.png)
 
 > Esta é uma versão genérica e limpa de uma ferramenta que uso em produção em um grupo de serviços financeiros. Todas as empresas, pessoas e valores deste repositório são fictícios.
 
