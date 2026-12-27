@@ -6,7 +6,7 @@
 
 **Review the month-end close in minutes, not line by line.** This Python tool reads the trial balance and general ledger PDFs that the accountant sends every month. It builds Excel workbooks that show what changed, how each account moved and which entries look posted to the wrong account.
 
-![Monthly control, January to June, built from the fictional sample data](docs/monthly_control.png)
+![Monthly control, January to December, built from the fictional sample data](docs/monthly_control.png)
 
 > This is a cleaned, generic version of a tool I run in production for a financial services group. All companies, people and numbers in this repository are fictional.
 
